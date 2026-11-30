@@ -1,15 +1,15 @@
-#�
-#�
+
+#Title: Railway_Guages
+#==================================================================
+#===================================================================
 #Scenario 1: Basic Data Loading & Cleaning 
 #You are given a CSV file containing railway gauge data. 
-#�
-#�
-#Tasks: 
-#1. Load the dataset into a Pandas DataFrame. 
-#2. Display the first 5 rows and column names. 
-#3. Check for missing values and replace them with 0. 
-#4. Convert all gauge columns (Broad, Metre, Narrow, Total) to numeric types.
-
+"""Tasks: 
+1. Load the dataset into a Pandas DataFrame. 
+2. Display the first 5 rows and column names. 
+3. Check for missing values and replace them with 0. 
+4. Convert all gauge columns (Broad, Metre, Narrow, Total) to numeric types.
+"""
 
 
 
@@ -26,21 +26,20 @@ for col in gauge_col:
     df[col]=pd.to_numeric(df[col],errors='coerce').fillna(0)
 print("Data Type of all Colums:")
 print(df[gauge_col].dtypes)
-
-#�
-#�
+#=========================================================================================
+#===========================================================================================
 #Scenario 2: Simple Visualization 
 #You want a quick understanding of total railway track growth. 
-#�
-#�
-#Tasks: 
-#1. Extract Year and Total columns. 
-#2. Plot a line graph showing Total tracks over years. 
-#3. Add: 
-#○ Title 
-#○ X and Y labels 
-#4. Identify whether the trend is increasing or decreasing.
 
+"""
+Tasks: 
+1. Extract Year and Total columns. 
+2. Plot a line graph showing Total tracks over years. 
+3. Add: 
+○ Title 
+○ X and Y labels 
+4. Identify whether the trend is increasing or decreasing.
+"""
 
 import matplotlib.pyplot as plt
 years=df['Year']#Extracting Year and tOtal from dataframe
@@ -60,20 +59,21 @@ else:
     print("Trend:The Total Railway Track Length is remained constant over the year")
 
 
-#�
-#�
+#====================================================================================
+#=======================================================================================
 #Scenario 3: Filtering + Bar Chart 
 #You are asked to analyze modern railway expansion. 
-#�
-#�
+#
+#=========================================================================================
+"""
 #Tasks: 
 #1. Filter the dataset for years after 2000. 
 #2. Select Broad Gauge, Metre Gauge, and Narrow Gauge. 
 #3. Plot a grouped bar chart comparing all three gauges. 
 #4. Add legend and proper labels. 
-#5. Identify which gauge dominates in recent years. 
-#�
-#�
+#5. Identify which gauge dominates in recent years.
+"""
+
 
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -95,19 +95,21 @@ if not filtered_df.empty:
 else:
     print("No data found")
 
-#�
-#�
+#============================================================================
+    #=================================================================
 #Scenario 4: Feature Engineering + Pie Chart 
 #You want to analyze the contribution of each gauge type. 
-#�
-#�
+
+"""
 #Tasks: 
 #1. Calculate total sum of each gauge across all years. 
 #2. Create a new structure (Series/DataFrame) for totals. 
 #3. Plot a pie chart showing percentage contribution. 
 #4. Add percentage labels (autopct). 
 #5. Interpret which gauge contributes the most.
-
+"""
+#=====================================================================================
+#===========================================================================================
 gauge_total=df[gauges].sum()#gauges contains all column names creating new structure for all
 print("Total Across all years")
 print(gauge_total)
@@ -120,12 +122,12 @@ top_percent=(gauge_total.max()/gauge_total.sum())*100
 print(f"Interpretation: {top_gauge} contributes the most , accounting for {top_percent:.1f}% of the total")
 
 
-#�
-#�
+#========================================================================================
+#==========================================================================================
 #Scenario 5: Advanced Analysis + Multiple Graphs 
 #You are asked to perform a complete analysis of railway trends. 
-#�
-#�
+
+"""
 #Tasks: 
 #1. Create new columns: 
 #○ % Broad Gauge 
@@ -138,9 +140,10 @@ print(f"Interpretation: {top_gauge} contributes the most , accounting for {top_p
 #4. Highlight: 
 #○ Years with highest growth 
 #○ Decline in any gauge 
-#5. Provide a final conclusion: 
-#�
-#�
+#5. Provide a final conclusion:
+"""
+#=====================================================================================================
+#=======================================================================================================
 #“Is the railway system shifting towards a single dominant gauge?”
 
 import numpy as np
