@@ -1,0 +1,1086 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Movie Ticket Booking System \055 Database Design Document)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 13 0 R 16 0 R 18 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 15872
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.070588 .14902 .247059 rg
+n 0 651.8898 595.2756 190 re f*
+q
+n 0 651.8898 595.2756 190 re W* n
+.105882 .227451 .372549 rg
+n
+675.2756 811.8898 m
+675.2756 878.1639 621.5498 931.8898 555.2756 931.8898 c
+489.0014 931.8898 435.2756 878.1639 435.2756 811.8898 c
+435.2756 745.6156 489.0014 691.8898 555.2756 691.8898 c
+621.5498 691.8898 675.2756 745.6156 675.2756 811.8898 c
+f*
+.090196 .188235 .309804 rg
+n
+505.2756 641.8898 m
+505.2756 686.0725 469.4584 721.8898 425.2756 721.8898 c
+381.0928 721.8898 345.2756 686.0725 345.2756 641.8898 c
+345.2756 597.707 381.0928 561.8898 425.2756 561.8898 c
+469.4584 561.8898 505.2756 597.707 505.2756 641.8898 c
+f*
+Q
+.909804 .639216 .239216 rg
+n 0 647.8898 595.2756 4 re f*
+BT 1 0 0 1 40 779.8898 Tm /F2 9 Tf 10.8 TL .909804 .639216 .239216 rg 2.2 Tc (DATABASE DESIGN DOCUMENT) Tj 0 Tc ET
+1 1 1 rg
+BT /F2 29 Tf 34.8 TL ET
+BT 1 0 0 1 40 737.8898 Tm (Movie Ticket Booking System) Tj T* ET
+.721569 .780392 .858824 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 40 715.8898 Tm (Relational Schema and Entity-Relationship Diagram) Tj T* ET
+.909804 .639216 .239216 rg
+BT /F2 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 40 685.8898 Tm (DATABASE) Tj T* ET
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 40 672.8898 Tm (SQLite 3) Tj T* ET
+.909804 .639216 .239216 rg
+BT /F2 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 150 685.8898 Tm (BACKEND) Tj T* ET
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 150 672.8898 Tm (FastAPI \(Python\)) Tj T* ET
+.909804 .639216 .239216 rg
+BT /F2 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 300 685.8898 Tm (VERSION) Tj T* ET
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 300 672.8898 Tm (1.0) Tj T* ET
+.909804 .639216 .239216 rg
+BT /F2 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 370 685.8898 Tm (DATE) Tj T* ET
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 370 672.8898 Tm (19 December 2026) Tj T* ET
+.835294 .866667 .909804 RG
+.8 w
+n 40 36 m 555.2756 36 l S
+.419608 .478431 .552941 rg
+BT /F1 7.5 Tf 9 TL ET
+BT 1 0 0 1 40 24 Tm (Relational Schema and ER Diagram) Tj T* ET
+BT 1 0 0 1 531.5081 24 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 40 625.8898 cm
+Q
+q
+1 0 0 1 40 600.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 21 TL /F2 17 Tf .780392 .498039 .070588 rg (01) Tj .070588 .14902 .247059 rg ( ) Tj ( ) Tj (Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40 596.8898 cm
+q
+1 w
+1 J
+.835294 .866667 .909804 RG
+n 0 0 m 515.2756 0 l S
+Q
+Q
+q
+1 0 0 1 40 546.3898 cm
+q
+BT 1 0 0 1 0 34 Tm 14.5 TL /F1 9.5 Tf .117647 .164706 .219608 rg (This document describes the relational database behind the Movie Ticket Booking System REST API. The database is) Tj T* /F2 9.5 Tf (SQLite) Tj /F1 9.5 Tf ( and holds two tables: ) Tj /F2 9.5 Tf (movies) Tj /F1 9.5 Tf (, one row per scheduled show, and ) Tj /F2 9.5 Tf (bookings) Tj /F1 9.5 Tf (, one row per ticket reservation. A) Tj T* (movie can have many bookings, and every booking belongs to exactly one movie.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40 536.3898 cm
+Q
+q
+1 0 0 1 40 464.3898 cm
+q
+.952941 .964706 .980392 rg
+n 0 72 122.8189 -72 re f*
+.952941 .964706 .980392 rg
+n 130.8189 72 122.8189 -72 re f*
+.952941 .964706 .980392 rg
+n 261.6378 72 122.8189 -72 re f*
+.952941 .964706 .980392 rg
+n 392.4567 72 122.8189 -72 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 12 cm
+q
+BT 1 0 0 1 0 26 Tm 49.29345 0 Td 24 TL /F2 22 Tf .070588 .14902 .247059 rg (2) Tj /F1 10 Tf 0 0 0 rg  T* -8.884001 0 Td /F2 7.5 Tf .419608 .478431 .552941 rg (TABLES) Tj T* -40.40945 0 Td ET
+Q
+Q
+BT 1 0 0 1 128.8189 32 Tm  T* ET
+q
+1 0 0 1 136.8189 12 cm
+q
+BT 1 0 0 1 0 26 Tm 43.17745 0 Td 24 TL /F2 22 Tf .070588 .14902 .247059 rg (17) Tj /F1 10 Tf 0 0 0 rg  T* -6.724251 0 Td /F2 7.5 Tf .419608 .478431 .552941 rg (COLUMNS) Tj T* -36.4532 0 Td ET
+Q
+Q
+BT 1 0 0 1 259.6378 32 Tm  T* ET
+q
+1 0 0 1 267.6378 12 cm
+q
+BT 1 0 0 1 0 26 Tm 49.29345 0 Td 24 TL /F2 22 Tf .070588 .14902 .247059 rg (1) Tj /F1 10 Tf 0 0 0 rg  T* -19.7215 0 Td /F2 7.5 Tf .419608 .478431 .552941 rg (FOREIGN KEY) Tj T* -29.57195 0 Td ET
+Q
+Q
+BT 1 0 0 1 390.4567 32 Tm  T* ET
+q
+1 0 0 1 398.4567 12 cm
+q
+BT 1 0 0 1 0 26 Tm 31.57245 0 Td 24 TL /F2 22 Tf .070588 .14902 .247059 rg (1 : N) Tj /F1 10 Tf 0 0 0 rg  T* -4.081751 0 Td /F2 7.5 Tf .419608 .478431 .552941 rg (RELATIONSHIP) Tj T* -27.4907 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.909804 .639216 .239216 RG
+2.5 w
+n 0 72 m 122.8189 72 l S
+.835294 .866667 .909804 RG
+.5 w
+n 0 72 m 122.8189 72 l S
+n 0 0 m 122.8189 0 l S
+n 0 0 m 0 72 l S
+n 122.8189 0 m 122.8189 72 l S
+.909804 .639216 .239216 RG
+2.5 w
+n 130.8189 72 m 253.6378 72 l S
+.835294 .866667 .909804 RG
+.5 w
+n 130.8189 72 m 253.6378 72 l S
+n 130.8189 0 m 253.6378 0 l S
+n 130.8189 0 m 130.8189 72 l S
+n 253.6378 0 m 253.6378 72 l S
+.909804 .639216 .239216 RG
+2.5 w
+n 261.6378 72 m 384.4567 72 l S
+.835294 .866667 .909804 RG
+.5 w
+n 261.6378 72 m 384.4567 72 l S
+n 261.6378 0 m 384.4567 0 l S
+n 261.6378 0 m 261.6378 72 l S
+n 384.4567 0 m 384.4567 72 l S
+.909804 .639216 .239216 RG
+2.5 w
+n 392.4567 72 m 515.2756 72 l S
+.835294 .866667 .909804 RG
+.5 w
+n 392.4567 72 m 515.2756 72 l S
+n 392.4567 0 m 515.2756 0 l S
+n 392.4567 0 m 392.4567 72 l S
+n 515.2756 0 m 515.2756 72 l S
+Q
+Q
+Q
+q
+1 0 0 1 40 456.3898 cm
+Q
+q
+1 0 0 1 40 431.3898 cm
+q
+BT 1 0 0 1 0 4 Tm 21 TL /F2 17 Tf .780392 .498039 .070588 rg (02) Tj .070588 .14902 .247059 rg ( ) Tj ( ) Tj (Relational Schema) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40 427.3898 cm
+q
+1 w
+1 J
+.835294 .866667 .909804 RG
+n 0 0 m 515.2756 0 l S
+Q
+Q
+q
+1 0 0 1 40 402.3898 cm
+q
+.121569 .541176 .541176 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Table 1: movies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40 388.3898 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Stores each movie show with its schedule, seat inventory and ticket price.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40 383.3898 cm
+Q
+q
+1 0 0 1 40 132.9898 cm
+q
+.070588 .14902 .247059 rg
+n 0 250.4 515.2756 -20 re f*
+1 1 1 rg
+n 0 230.4 515.2756 -31.6 re f*
+.952941 .964706 .980392 rg
+n 0 198.8 515.2756 -20.8 re f*
+1 1 1 rg
+n 0 178 515.2756 -20.8 re f*
+.952941 .964706 .980392 rg
+n 0 157.2 515.2756 -20.8 re f*
+1 1 1 rg
+n 0 136.4 515.2756 -31.6 re f*
+.952941 .964706 .980392 rg
+n 0 104.8 515.2756 -31.6 re f*
+1 1 1 rg
+n 0 73.2 515.2756 -20.8 re f*
+.952941 .964706 .980392 rg
+n 0 52.4 515.2756 -31.6 re f*
+1 1 1 rg
+n 0 20.8 515.2756 -20.8 re f*
+.992157 .945098 .862745 rg
+n 164 230.4 26 -31.6 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL .8316 0 Td (#) Tj T* -0.8316 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL (Column) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL (Data Type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL .8474 0 Td (Key) Tj T* -0.8474 0 Td ET
+Q
+Q
+q
+1 0 0 1 195 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL 2.829 0 Td (Nullable) Tj T* -2.829 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL (Default) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 235.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.2 Tm /F2 7.8 Tf 10 TL (Constraints / Description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 209.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (1) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 209.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8 Tf 10.8 TL (id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 209.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (INTEGER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 209.2 cm
+q
+.717647 .47451 .121569 rg
+BT 1 0 0 1 0 2.6 Tm /F2 8.2 Tf 10.8 TL 2.3051 0 Td (PK) Tj T* -2.3051 0 Td ET
+Q
+Q
+q
+1 0 0 1 195 209.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 209.2 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (auto) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 203.8 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.2 Tf 10.8 TL (AUTOINCREMENT. Unique identifier of the movie) Tj T* (show.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 183 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (2) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 183 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (title) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 183 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (TEXT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 188.4 cm
+Q
+q
+1 0 0 1 195 183 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 183 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 183 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (Movie name.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 162.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (3) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 162.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (genre) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 162.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (TEXT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 167.6 cm
+Q
+q
+1 0 0 1 195 162.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 162.2 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 162.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (Genre, for example Sci-Fi or Drama.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 141.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (4) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 141.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (language) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 141.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (TEXT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 146.8 cm
+Q
+q
+1 0 0 1 195 141.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 141.4 cm
+q
+BT 1 0 0 1 0 2.8 Tm 10.8 TL /F4 8 Tf .117647 .164706 .219608 rg (') Tj (English) Tj (') Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 141.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (Language the show is screened in.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 115.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (5) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 115.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (duration_minutes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 115.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (INTEGER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 120.6 cm
+Q
+q
+1 0 0 1 195 115.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 115.2 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 109.8 cm
+q
+BT 1 0 0 1 0 13.4 Tm 10.8 TL /F1 8.2 Tf .117647 .164706 .219608 rg (CHECK \(duration_minutes > 0\). Running time in) Tj T* (minutes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 83.6 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (6) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 83.6 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (show_time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 83.6 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (TEXT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 89 cm
+Q
+q
+1 0 0 1 195 83.6 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 83.6 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 78.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.2 Tf 10.8 TL (Show date and time as an ISO-8601 string \(SQLite) Tj T* (has no native datetime type\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 57.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (7) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 57.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (total_seats) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 57.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (INTEGER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 62.8 cm
+Q
+q
+1 0 0 1 195 57.4 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 57.4 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 57.4 cm
+q
+BT 1 0 0 1 0 2.6 Tm -0.059351 Tw 10.8 TL /F1 8.2 Tf .117647 .164706 .219608 rg (CHECK \(total_seats > 0\). Seat capacity of the screen.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 5 31.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (8) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 31.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (available_seats) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 31.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (INTEGER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 36.6 cm
+Q
+q
+1 0 0 1 195 31.2 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 31.2 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 25.8 cm
+q
+BT 1 0 0 1 0 13.4 Tm 10.8 TL /F1 8.2 Tf .117647 .164706 .219608 rg (CHECK \(available_seats >) Tj (= 0\). Decreases on) Tj T* (booking, restored on cancellation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL .7204 0 Td (9) Tj T* -0.7204 0 Td ET
+Q
+Q
+q
+1 0 0 1 21 5 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (price) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 5 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 2.8 Tm /F4 8 Tf 10.8 TL (REAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169 10.4 cm
+Q
+q
+1 0 0 1 195 5 cm
+q
+.117647 .164706 .219608 rg
+BT 1 0 0 1 0 3.8 Tm /F2 7 Tf 10.8 TL .3075 0 Td (NOT NULL) Tj T* -0.3075 0 Td ET
+Q
+Q
+q
+1 0 0 1 241 5 cm
+q
+.419608 .478431 .552941 rg
+BT 1 0 0 1 0 2.6 Tm /F1 8.2 Tf 10.8 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 5 cm
+q
+BT 1 0 0 1 0 2.6 Tm 10.8 TL /F1 8.2 Tf .117647 .164706 .219608 rg (CHECK \(price >) Tj (= 0\). Price of one ticket.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .909804 RG
+.4 w
+n 0 230.4 m 515.2756 230.4 l S
+n 0 198.8 m 515.2756 198.8 l S
+n 0 178 m 515.2756 178 l S
+n 0 157.2 m 515.2756 157.2 l S
+n 0 136.4 m 515.2756 136.4 l S
+n 0 104.8 m 515.2756 104.8 l S
+n 0 73.2 m 515.2756 73.2 l S
+n 0 52.4 m 515.2756 52.4 l S
+n 0 20.8 m 515.2756 20.8 l S
+n 0 0 m 515.2756 0 l S
+.8 w
+n 0 250.4 m 515.2756 250.4 l S
+n 0 0 m 515.2756 0 l S
+n 0 0 m 0 250.4 l S
+n 515.2756 0 m 515.2756 250.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 40 126.9898 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 6.5 Tf
+7.8 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 39 658.89 Tm
+(SUBMITTED BY) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 101 658.89 Tm
+(1\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 110 658.89 Tm
+(SK Hameed) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 169.8235 658.89 Tm
+(2\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 178.8235 658.89 Tm
+(Susmitha) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 228.2515 658.89 Tm
+(3\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 237.2515 658.89 Tm
+(Ramanjaneya Reddy) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 330.616 658.89 Tm
+(4\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 339.616 658.89 Tm
+(Saranya) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 385.27 658.89 Tm
+(5\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 394.27 658.89 Tm
+(Tulasi) Tj
+T*
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0.878431 0.576471 0.168627 rg
+BT
+1 0 0 1 430.9395 658.89 Tm
+(6\056) Tj
+T*
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+1 1 1 rg
+BT
+1 0 0 1 439.9395 658.89 Tm
+(Varshith) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3115
+>>
+stream
+GauHOBlD`s')h6*;8@VtAME)IH#nKV5dBO3f!aX1oO7n>#\]('3T8p/.=2KiO.TnQC=2#aWg*^IUV:&7=&iV26pS]*K`8Rj!']**lNI;5Jc,R:&JVIQ^p;;c3YN3:C8(`\U)St`5YtJ&<![:]cY+[4oX'ZVG/7(>O04:H&6U[qdf;I[dImFP;[_sVq5%Z?Vtp723r9?/Y=mW]#(Za6cX^jQ5E2!F9W[@Jo*cu;o@n%rAq'gX:U#>ONNXg"cr=0&7<p&.aKu`l3L(Ea6c2,L#c;8RU&p8!=9Ym@+Vdr*ZN1,(<E5-&<NF8i=Ip8@"ALd#U4FFu^Mt1_!OSp_8gD0lKnl;t+_,j''0f@$N_(Uk$Yh`ik2&[r'KQg6f67i\$6:+,p#H;e38kdW"\_&AET702P:@53'b+'"EoT9n+>I`JTN<gT\o)&IYCb80LdY4e7#;XFFKPJ38PVmeP>h8Zl9Br4\e$`!An4!t4p(]fpJLS=$QnCLkW64'Z/Db5<e1pl5UYd*)7Yo_IhW&`(DSKHL!_Z42Jrr+Z[+rj`pVuCc6f)Mh[@3>i$FIQO?C&b5=Md?a&aXC^fdH.UQ#9:::P=mhd)S[J:k#ph0m;/?Le5=i[!7qcH!84lfuW]5TCM5iQ7!TJ@@jlOilb(n=7V[Y(bG`;=nm<C/m5@Jlp88.]aOJB1+IC$2n&DcXu=kkXbo:$S'9So:mSn^5Zn3OJ3IEl`KYd*Wp"d!l<B*@.X\_!0!GRVp>!'cdVTJY@tGY$lWJNEQE##F4fun/4_on:RA%Hj3s;'*HCmPdksQkEE,T^(eI6<V&bDij>N-8]ulTgn!3pUHKeQS7MCo1::9X(Z&0@/6^.r`MMoYsk#S>X4+Sd<FQHA\mRbG2drB?'`3g<Z]8"_J$Fe#_XGYp2\3u(hNQrbu)ha4@6\p-.i"IJX^j^WRS&`PQnqahSF=!Q[9D=F:Xg6qLU3VE7E/Bk(*-&F[rH*TC@@>:42H#Pid_pQQ[XQXaM_[:Z-Zjnn:,\+K-8GE*'/s67]]XBbDo>S*(iln)iLZoS*0E@"V/51;O02L[9Qmj:K/'d./r>8s$"LlQGb<"e&AZ?iOMP>`8)Ci-qhG8&25'3X[Q[oRel\ltoGe<'=iFAq5>3n/X&P]l8WZB+jR[\=a`qN"^,J"]<`gsgc4@^e@:`;;MdVt-0Y>$0@dI=LmZ!N)N1NP-Ae,h@gE^MC*ffYN)W09?l0Ne+V5JG:DF<lrXUF">%283HF#OXnd">5F\nO@?TNJ3@(oN0GWILEI&YUArK':0p^NINM&V,KXNlC=.@W)W8<CVPG8\SSbXt&<NFGFX[U9J,13Blpr[RZl\n1]3NdWiB(R_T]iKse/SricOjC%34Hm<9X[NgFDEb-EV3>qF=B'<;PPO^23ombRN0ObRE$D$!.l7F_#6&LmI8a<;`a"NY>92ljaMHjcL<jcGd_,tCqhqOcRbPHn6(XjJ7O>_Wmq#p[O5K7p/CNFlj:G4u"j^SPkd[C^/GHr2m\=SmBXdbjYOLsY(4Z0N[[mjZcH3MQ3#LdY0dpIIU+rbt.ujS"NTVfmF9b^fDirorI-8rW+ZWYgi6BV$Q`mJLC`?c$+2!:W(+G96sTD1h`PA<msC)ZdB>6Y1X$h0jTiHp;q:;5,=&FR7lt2L6k$$)0oV*Ap20BQ2uW8f[lco>Y"BD\a<9(Y8A]2/E\(fXk9+0#MCTL6:NG0uMJlo(_uA4%]O]q(JsmSs/OG,K!*q*@1.V[k.[2PPDoDg]%f)DqZu1'6UA9F2R9*,,oms'\D1?:^KnWoS""VPc`O&>j8]IqBq.\3hO_NVMf5*P(!8-2%12dci[5$XeLK'BZ&11GG>tphkm2?p^h:C.Bu`65girUH%,J#($/$@G6gc'boL0[*?dcqB^jbmj8A$r^K&\uAU]0#JKg:o;1/*BI'=$W#o,pi;st5Z4`0hJ=oNDP%%_s"l#QdNcpRqTZKZVe;GZ9A7fPW&fDW7Q27kuB(L[!f=_u_,Gkm^ZW7?jq\2mj#IokPb#qY@J8*B#?ULiGt`AF=ZL7EL;rU*oO^clE2&,uL[Rerc)gkUJ>%P!&d.nC<r$>u65e<qdY#d]f'TWG#l03_-YMJ@41X',+jF=pK\58TTL`+:F_kG",[X@sr=>Z?SsNL2#:)#5.^"?YA%)!tUe@WA:pdqJ2X?f%[dW01EJ!S"+`1k`q)VrQ2oInK;Z<Xe:0DhGj)&fgUV0drpK,bfr'>2Lk86`fA[lso9+Xkp':9eVu1"TL*k]53A]Gmn:P^YM!Y?/Nao3+.-A0uIH:5usI3m6VpfPO9g>`+U&pPm3[ZhG)rGOro86W2[a7dXc5Bc#W7@,"4S*kU[P0DA:uVB\m7Dit.*@DZl0o@fRkDK,8j9j?4!V-lekD1TmS),"(i<pAQuDd,_=_c!ku^?@7H"lYF,G3%C:['a''t4-XcT@AP^ajMr*\#[W/?lg9F5QG3T0\4p.GWL::H8tUdk%:%j4rM3:l1jt!oZ`2#!25,do%nCD`/+0'59YUAr0P#`XZl'b[3\3f1M;u3a[g`T$2-A7OEBK]Of#*Yup$B+5K6O[[CO3kdfgFf7gC:2(SA0$5@>Ebu(q,(80mRQd_jhIudH77Yoe`D[P@*ce`$'@77eE8@EU,`1fTE4d'C0+THe!KLTpDbkGnC$Wpum(p;qLV*@M=scae86`(YV-m@Ad>Db4RpRnl5+Gdqt3[n:U(R3*_*]h._os=62's$S21q=I3=(.G-`PY/RnU\a)HAjd;giI5Kr`?2%B'_&^5gp,V%H>kAQ5h%7AQUqXrR]fu=+"o-"2oCRBr*)?t:;=`4K8?Q?\n&(#HiPjaS]h6%CfT2X\3=A_4JbL(N/#)^rDVb@@gYLph!5UQgi5p7a_#^")cus(8\H[#bc%gg,"E-*P9i"DE[CVo'^YC_c?o2]q-(W8Sd"Sm>nsqVjlJ?rI_DS/2nR@\;7IWI:OmY[Kgg$^5j>Qmu$'TtH/g#]>5%aPe-8R91A^Y6X8bZ*!LTREWAT^)68'F$[a`*jJ/d7XXPgsN>pJc?]:V"btat3"L;(ufD/NAb+V2Pa[8O"#VEfDl?=jFC>(,bCKDm8ij:5^l%)edX)77N3Pfg"1u"t]~>
+endstream
+endobj
+15 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 4827
+>>
+stream
+Gb!#_D0+Gi')o%@JT#[P%?CK[OR,\[`j(fINFO9CHG/*E-:>t8bmQtN&finipZ$19nOCZa/BQ,[[1`oJJUId-%mY.N_Z-/*:8Wu`(pgukjGXI)rlfU$6u77nL?$)lK-90A$<%^.8K(1GJiFNK`7b'75_B24E(oPO5V"eCUQD<W#&0O&Ccl86Db'ge)7&eSd@9*^]blacS=I9%(EY9L_mbT0s2)P2_su]D_i#["*aYAL3b-4*UYjo<cc/2Tn\<cPfb46Cidlu`l>l^CK<Wlj80pmPJlKR9#n+$m9>cRV^OeuBISc5q@A4'%=WGJ587L]8.X!PNUB2_t_%d?2rWP(p!_RY@B`snAm.7RN3(*]]:T+l77uY_r'#\JWCo,NJ7#!ZSWk9cnFUfZE2oRUdH%!YdkNo_&YNP_'NDUu4i\9J[b.IS_@'\>W4[__s=d$d.o?$X@,8Id[J$aKSN+`TZiaWC:$DJY76SL$hSRI'Q@1pRo$>Qo":lA_N!ZknroFqne1[;fTKDc\=:"ao@DJcVf.;r;OrVhAhZ"f->_+U<s]#g-nN<L,=j2-m?plM^^CC?`-1T*5$@Vl\%1@<tLo0c$_OMfre_bLF@l8u^/fTk$Dh(=KfS'5O>5:kIMfrSWTX<G7ZL>=KR3P3PZ3LeR#JN?p6m;CPr9P7_U@UY]GpB.iPY6m0>np8-05P%HFI01,$hh]@LS56/:@d<Q$rl*6m`beYhSB\d4p%9[.lp&I:`b'9Mc0K;a7LsLQ0&E>D570//AV/-.0%7'/;s;VS3CqPoK,>@(ldA'-CfQ3#S>Tp0-].D:i&blmT`g?q<>@n'VNdo%&tibQ?tD+?NRbhk`Cf>!L.$&;J@,UXKU07G_,d@O1O/HV8S^5cBd2+a+4f83nV?;j_pcNnalr*NouT:=Huf#Ir6R(J8*?Z)J%/l>8#%e#)i^h$BB`D?M.//\(4nq^BHWknRQ6HQ_uM?80c4)IWNB,%Jc=a\eTF0A,#/638muHA(+<!Z=+nZ=0WI^<#<OD%&fK]%b7i-)=(#EFB^:[a.\6b3F1a#/G#B1b,d>l.SH6>&8#&u7X^8R]l?L)nli\`-P!'KpJ5)C7P&,[f#mT^pdWU.]6oI<H"mN3jT^H]fOB>BP4$i^F+Rq<0I,#d@WBj=S?dZ(=BuZeo,`iJDFXsau#TR80_GX#QXHLr7G<;W(C]rWq.qDK@K'_bknn>:ek@tnAFe6FnJ;In3FluUXR@jds9em7jVj!'i8>t-aSc;s%-cl.c_U)>0V1_NQ`DfR[5fsogPS8JdSPFspObX5kJ2GRbRXpTAQ"gk=hBP]/jt"d+5k,PH,/cp)$If^s.Zi$3$ka]m;DdPL4kkXj^tK!tc;RZ,Tc6`q4ZA3hKa#ZP%+53bjBeEd>M)V=YS"e[$5B5L0Yr%`2VHdn=&YHiC/U4b"mLop'@q2qAO/Y9bH!P[-_tihAV!`'DUCX.)\69bcaV,>A'-]`"9K1)R[B+WWqhIfdGkS3_?^;_=&nmhEsaA0C_7a"s#Jq=h'B8j6E)>T<GWql0'[`>l8mpOWN/@dXpY&(2bK&t<F0%i!>t$'@n2#%N?`-pL/Lec_fDLu]"4A0')cNJep!+qO8GHmNmk_k=X^>b:jo;RM3JcjEAP6,e<JFr4mj0Rjmb%2.RU0WQ!lI'$Q,P6lI2KKS)/S\GjO[0J1b#B..j9W)B+J'YBa:4QW<R(1j=?@e/UA^XZ7*ld9K6fdI"T:oGQK3e^6Q&*hI8-K`J2"L]\<aZ`u?&eM5=36'qZWUjA9Ek%Uo:LMo^4.<9QhNI6?^2NFM$4cZ4'86-pmOsC%+#h+1W+N%cJ^;[l6f0E56Xh#,!OX.'?2V9$38H8u^P:$_bY(ld?##=lM8TXhUd<WKB83,AKe27/<<=P=7Zk-e.2B%E3))NC#NAGE-[*LM(<f<We?B31[XI,#MK%B\-DLo[;=G4Z+cihG&6;[@O>'SP38cCs@UENmC.[M]>MKEr`GcipfBrK;tlSr]nNjJUMG>Se7-V%"E(V0^bBf]CM-UlI$!!C)#j`+`KU^XY'%WpA.NVQaX)XXR0^fb[^g0&S/"^6I>&eoo@U`0=*^Iup4fG2Mb;u*H6Lk_EsVlTh]8<Kr<-n`7J;NrrA$M9>pUGrZ;RIV`b72\Qq6q!#3-@Ag3`.H#Z"48="L&5-_^bf:'5\as;+>roo9R/Ps@CKnT+A^I0!-6`(3W[=.YT88*3bcorYT&+)J;YgKco7cf!(:h\!GKGpjKpsRrV$`9.$B`K$QXaN^InPfLeY>YT>!Z03Y"pn6ULB.%/YVJh@:$B:[T"CCg,%IeTl)k-N`Qqm',.\rch'Id.`ji#OQk23)&0V+Rn@Ja?M6r#lArnoQ(#jNSqU_7YQ8"Kh10rF,.j>\?NXekRbPaTq@MKD[1b5d,`GWDpdM*_u@[Wh?7pKi(_SEaac0u_sVc3=^6BtS%am?3:(Pc3ZrAgki\2G=hnJ@8R>2MWp8+?&S_lcR%P$.qfkrp<Ro,3gMGHR+@%n_klV%#0a\4Wdm^,d=&e<rXNQI->G"Bo(HYQ]T(3%j']En_da(<pmMkQ"\FhCj4kk^*=&biS-6:bsMf.S)"!)7\@:PoTHb>F"k#*$;7-<&U!l=i.FoutP9,!s+\PWu2SQeCfS\*k">`o:&W0r(*5j$NAi*5gS7B8]Y;2AqtVh&VuM[*;QRaB0LT0"2JJZ^&Xc*5nIE2fEkl=!d>'Z4-g%1i:"QYhDuX:HkD%"mKk%PoWl,XT_[HV9<e]X*'*]"3k$<m)bB`Dd"_.@osO6U`UmI&-(ADuH&Y5q8U(9-!/Rg.k#cC&f([ag,<7VML>2@nG3B9.4NT$8TRf7V)hGBUPN/YsNOOWcj"0g_&)*FY0jFPL&I"+C(2Q$b@9WGk*EfrJhe/5I7[:]SoBIC8;EEEjUdX:dl8F@`)Sq2LI\04b%g'p0f=,lX(&4pm.3PUJo7fcAo@sMkC_HN[mJsFK$1Sk)L=r(M9bCqctaeYRVtQO$9foWN-nf#Kh/#N;\R<^j_-N=,pDrg(@H8LP\jeqU>O=R[Y/q&m4u'^hAS<:?H^%hs$)-e$]Oo^9dRGGra.4hq4:T>DN%Zr685NXc<d\0fpR6@s8D%^+fd+[H4Z,9M\)o8NR?)1*T3=f.>#@>UaH<^c--J(:=COBO!ek_q5AbENHg"GQAUV(nZ+-li`P3TB^(G%52AcU:dXqh6=jNXtY!kh&Gqi]A$dKdX=5IWcG5HD2m57\bmc`6l((XLAiL5h)(3o"%c"17TNH=<Z!EQb==V\FN1nlJ%.P3O9r(QfZb1#!36L!#fE/A.33s6!g3-/J7gYL7iC^QqEYN]XWOC?FGNLWYQf7dbRMIb5,(ONk[tdt#:,!FA`_AY_@p0!ZdcVL?`b+ef=u/AM/;S6O+7B2)l=PiLX+)@;R=t&hHEfPDkS4o?Cf'E4=Bt&WiYflCq9[#aT5SI'2_BCg:W7-dgm:g6kK0</"_I-Qd4j#;q12&<S]5PY20OK,h;6i^)'H$X%SS'hq'MBhF']&^<uWkUjAY_@%jtDJZN:0%e&t6;)\K/GR"I*ECc\:iTR/?Y(4@A"pU0E4b:Eb;'V^M?rXJ5U+2U@/U>Fu./D?`@af^AZW!;5[h.4>GNNIN#.ZSV]\0sCqti'C2=lX#.p*%I,MIphcm(oY@'JX,pgK9VC?AB!4E"iXEBV5H!#[RXUJ50S;&&K?5-e&YOT3_e`R3Z7:qo;Gq!Nf@<jTo7Kap#F$-TFrg+BD:aW%[%b,V2gR*=jAja:5kPBgZ@:uPLNp[=+)4g[<)26Z\h!S-lB](/c&o<!jP;-T+3,6Me(f^@GXZ\m90(&NPQh4h[V#U+E#qP+<6F[(]ogO'WR?K>2ORDs^pnajYZ%W\HFL$pt:VH/>Y^)!7M&DXqtM)N'lTA8'GG$.d#Gf#nPqi_:[dQ*UWc<0:kDD2jk)0Wl9`kI1cMsbk++'IfPZW@^>>X1hGhKd(j9[7OV]W>8m2"U;/c7aGJ*tO=%GbV,/I!CRs[_g',ffTL$bqX$M9mfgnk0R57Jj,dZp_a8[ok]UhA%p6h]79MfmIo5ZESfdCUi)(U3G?4Rn#Bjqi_5t:,qW9sr8%Z&2pG_bhBLK9)"`'U_kZ="0XK#jB'V[)TogN/eEW0%%[]QM`?B(+-4r)9+<Pfk[8sb,W082O`S)KYj"]FMc+C%-k8&BYh3[c<r]HZG?ufVW:QC+f:Z1_gG/#IZP$t#0gT`F$[ZK%Y='/J*B2H*mAaSe.[d-opSGnlN@Qd@>B!3bH?4W+R5_?<6(+&kT0.bn?XO&P!O4hr!lnDgk]1^u1=5X3P5pgesJe7P5O1SlKCrfS>^-t)q]rfE`m;2,Bm,J!.B!:jM)n*J$_L?iUHoN1Qqm*b@^V:h]&(q:K):QAP>e]W4G$1:,lEC"8DS;*@Lnn+t>Kr9Oq7Rc=&+Nll2o?1$NT^I4TtU&#T<3P<;LD]Q?WcJQ_IY[E%Ou?H*g]1"2H3@287FhN#:l)R'%=aEej.[H1+eJC2Zk`[^<\Xikd"N_*Y2&%0QE!Hl?64Vo$Q7;lNLfW)8!X4X+D@Oc<d*4^E"AB@hjKZMe7V!@)j)^RDiau-+QTS91+A069a)8lgu^LQ4=NhUZ5'WCR-m,pE&mM^`2op##(U1S8WlO$*d=/(H.TVc]o!I6T;rgg)3P%8.;k92m_cVEQ6VCJnYaFml#Nl56838;1BQUkSHHR!:h-NSfJ89:S@i=@$Dqm"%[-`<?c:0*2$_+$]sQV$fH0qhgS6.mP1R9mDm^a+/^.%W@&W<SL)5AZNNnI>7[^IbmB(.6>^G$g@gK"h0&B6L$t^2.G3R.T=OB=~>
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1790
+>>
+stream
+GauHKCJW\W&H0nX(fe-s<8`*$MLDO+8s=t+j?[9S[1ZBE3(n5V#PA1&[J.GnnN(j[,S$N]\jdstSinlVAp2Hb5fOli52?4sXTL4P#nR91)^(TFJMRGo*.0i01h%?.$'Njo23i]fl\_MNL_g;*OTM)$NEIjLVdtXea^>`]1/5pp-\0+^jPtcB1[(B.#Mr3&kC`:BfUm#9NW@uRrq<s!pMJNZd&6TqC^g86mrCh:c4N$C^j32>YA6N]FOb&N\L3PFZ^4?CNu0.k^oIR#-!R7J_=S.C_8APe_N[+c5QJBu91h]5<mQ/t&'@n8TiqdX5Z3JXUgXR;'ZLuL!\oJ"(]/JIqjL<n'AacRSNo]nF5!auUaqlV@`j+bH;V`pd_4`C!uB15:8.-]7Eg?!;H4q*Z:RZQ$b"udeSIHX<RdO]9YK)h)f3/BjQb:)\doY][R0QSo,8gILnp%[,H\Im/,o\s\KgF;M;*bP=Vi6GO!LH&10Q.GhHRhuKL,Dkic2cHqKB]8ZIn8uSZE't)mt2&k(phM?$Qjt>"g&A-;YKRgB:Q"8ZdLh699jU5Qj=5]U4Ru([54fUus#bfsZcSj2'5d`\8c3as"Ik'(Eap_S#kuEl0UBk<.ns0dN06$S6k%GU*%@4[4ZW07B0m_hc9=kKuX&;%+O`kXBQ?LJ[T04WlM8KEW@X"a/6gdM/b9gY+/P2s]5,MCOpnjgM98h;SiOeTT#ka-6G(3(C3h>EqC7"W'e]U.U4989k!s,3CfrmQ"#;r.;n(Do/cJ,Z9`,i=WDL,?YY^%XG^1D@Wp[J`pf+r;(PV')aANRLOba/PA^RFlT)'K_uaI*I<I:MYXkDLM,F9B/1=uVDRaicShjFqT4<<977;r`Y/TsQc!6ieUiSHj&S>O(Kl44/&Pkao,F"k.F<%mHcb[;ati+)(5k(,$bS/dGu=kRZ6Y->%X1e0V-&0urfc+#@?u4*,Ck>.3ACu2[!PQCPkhY=Zh0)L9)s.]4J,pVHkXG0@2K<<O>#70QmqD4i@ah/rfi]JCm7@g21JdHV0*@*H[LQ`:=&6g9i+[NO?+)%?+\_Ue!>*c877*V@hu@XBCV5cINo#J]-;fA%(=\Wb0hio<h[4KpiJ21d=09]lR;VPk;/Fl='Yt5/9JGk0:.B\0?U(:Od.?/a58O3Fl*bA?SoB`Cui(9E4"h#q,jd;ekELP[EU3=K=VJb$2@r8Z"pr+g=V\%T)G@g)c'CUqnj!ArS]A#dM,Remm#<AeZrol_B8*RK0%2j1H-'!bl]$H1!7J%h;.mu/(uJk=dT1&-?5L1jWa*3Gi3fidpfW;.F>)k[S:F'<@)p/J^2<H\jVJRs'MR%,?O$p,(235SrL=3aP:!QZ`j9s!jAm!]u'AeE`2QV*p1Lg%S/7fkOB(%UG1bHc?H$FA#J^']>T1kL(jiiOS9:^Bja#Gd:3j"3c+Ekm((BACloO__5KHo%-R7=1qNI%@st'9[7bTd]W09-0JDL8Dt?TagWWM:::li[#G*S[s*58c6gMq_<<0^V[!.P3CfnCPq<Fo8[Z^Ttkj)HjoT`,ik#hUl@?SW:\7ecBRgL&_fSHeM\L"o]l(B&1h=AhV9sd7KC6qc43qjq(@9Hu;&6DB*p8uPDmuWc(C@d:9=cF-M.@nmc3i1jX/J#kOTf9_Ig)N,AW6InDGOa6>\gsb^l)YC7S*[?S.Y`pQ:J!Ei4?kGJ[!D^*EQ?/@E(Kj8kg_N\pj$^M+dMG)(PX*-behm$<uB[al$"HjdIlfMLNp&\oMRJ^R9qG%r?mtI8MS,u_8#g*Ni2~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000121 00000 n 
+0000000201 00000 n 
+0000000250 00000 n 
+0000000538 00000 n 
+0000016463 00000 n 
+0000016570 00000 n 
+0000016677 00000 n 
+0000016789 00000 n 
+0000016901 00000 n 
+0000017012 00000 n 
+0000017118 00000 n 
+0000017234 00000 n 
+0000017436 00000 n 
+0000020644 00000 n 
+0000020719 00000 n 
+0000020921 00000 n 
+0000025841 00000 n 
+0000026043 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+27926
+%%EOF

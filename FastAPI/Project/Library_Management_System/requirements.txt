@@ -1,0 +1,14 @@
+# Library Management System - FastAPI + MongoDB Atlas
+# Install with: pip install -r requirements.txt
+
+fastapi
+uvicorn[standard]
+pymongo
+certifi
+pydantic[email]
+python-dotenv
+dnspython
+httpx
+python-multipart
+pytest
+pytest-asyncio
