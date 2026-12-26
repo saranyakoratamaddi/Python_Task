@@ -1,7 +1,7 @@
+flask
+requests
 fastapi
 uvicorn
 sqlalchemy
 pymysql
 pydantic
-flask
-requests

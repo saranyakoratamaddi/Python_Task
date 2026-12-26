@@ -142,6 +142,24 @@ def get_all_students(db: Session = Depends(get_db)):
 # 9. READ ONE - Get student by ID
 # GET /students/{student_id}
 # ------------------------------------------------------------
+# ------------------------------------------------------------
+# SEARCH - Find students by name (case-insensitive partial match)
+# GET /students/search?name=...
+# Keep this route BEFORE /students/{student_id}.
+# ------------------------------------------------------------
+@app.get("/students/search", response_model=list[StudentResponse])
+def search_students(name: str, db: Session = Depends(get_db)):
+    search_text = name.strip()
+    if not search_text:
+        return []
+    return (
+        db.query(StudentDB)
+        .filter(StudentDB.name.ilike(f"%{search_text}%"))
+        .order_by(StudentDB.id)
+        .all()
+    )
+
+
 @app.get("/students/{student_id}", response_model=StudentResponse)
 def get_student_by_id(student_id: int, db: Session = Depends(get_db)):
     student = db.query(StudentDB).filter(StudentDB.id == student_id).first()
